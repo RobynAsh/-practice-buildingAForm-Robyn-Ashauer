@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head> 
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, intail-scale=1" />
+    <title>Website Feedback Form</title>
+</head>
+
+<body style="font-family: 'Times New Roman', Times, serif; line-height: 1.5; background-color: rgb(173, 178, 225); color: #0f172a;">
+
+<h1>Website Feedback</h1>
+<p>Please fill out the form. Fields marked with * are required.</p>
+
+<form action="/submit-form.php" method="post">
+
+<!--User Info-->
+<fieldset style="margin-bottom: 15px;">
+    <legend> Your Information</legend>
+
+    <div style="margin-bottom:10px;">
+        <label for="fullName">Full Name: <span class="required">*</label><br>
+        <input type="text" id="fullName" name="fullName">
+    </div>
+
+    <div style="margin-bottom:10px;">
+        <label for="email"> Email Address: <span class="required">*</label><br>
+        <input type="email" id="email" name="email">
+    </div>
+
+    <div style="margin-bottom:10px;">
+        <label for="password"> Password <span class="required">*</label><br>
+        <input type="password" id="password" name="password" required minlength="3" maxlength="16">
+    </div>
+</fieldset>
+    
+
+<!--Preferences-->
+<fieldset style="margin-bottom: 15px;">
+    <legend>Preferences</legend>
+    <div style="margin-bottom: 10px;">
+        <label for="feedbackCategory">Feedback Category:</label><br>
+        <select id="category" name="category">
+            <option value="" disabled>Select a category</option>
+            <option value="general" selected>General Feedback</option>
+            <option value="bug" selected>Bug Report</option>
+            <option value="feature" selected>Feature</option>
+            <option value="account" selected>Account Help</option>
+        </select>
+    </div>
+    
+    <div style="margin-bottom: 10px;">
+        <label for="preferedcontactmethod">Prefered Contact Method:</label><br>
+        <input type="radio" id="contactEmail" name="contact" value="email">
+        <label for="contactEmail">Email</label><br>
+        <input type="radio" id="contactPhone" name="contact" value="phone">
+        <label for="contactPhone">Phone</label><br>
+        <input type="radio" id="contactNone" name="contact" value="none">
+        <label for="contactNone">No follow up needed</label> 
+    </div>
+
+    <div style="margin-bottom: 10px;">
+        <label for="additionalfeaturesofinterest">Additional Features Of Interest:</label><br>
+        <input type="checkbox" id="news" name="features" value="news">
+        <label for="news">Product updates</label><br>
+        <input type="checkbox" id="darkmode" name="features" value="darkmode">
+        <label for="darkmode">Dark mode</label><br>
+        <input type="checkbox" id="shortcuts" name="features" value="shortcuts">
+        <label for="shortcuts">Keyboard shortcuts</label>        
+    </div>
+</fieldset>
+
+<!--Comments-->
+<fieldset style="margin-bottom: 15px;">
+    <legend>Comments</legend>
+    <div style="margin-bottom: 10px;">
+    <label for="comments">Your Comments</label><br>
+    <textarea id="comments" name="comments" rows="5" placeholder="Write your feedback here" maxlength="500" style="width: 100%; padding: 5px;"></textarea>
+    <p style="font-size: 12px; color: #555;">Max 500 characters.</p>
+    </div>
+</fieldset>
+
+<!--Submit-->
+<button type="submit" style="padding: 8px 12px;">Submit</button>
+<button type="reset" style="padding: 8px 12px;">Reset</button>
+</form>
+</body>
+
+<footer style="margin-top: 20px; font-size: 12px; color: #555; text-align: center;">
+<p>&copy; Amadou Sy, Danny T, and Robyn A 2025 | LaunchCode - August Cohort | <a href="https://github.com/RobynAsh/-practice-buildingAForm-Robyn-Ashauer" target="_blank">Repo Link</a></p>
+</footer>
+
+</html>
