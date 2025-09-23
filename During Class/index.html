@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, intail-scale=1" />
+    <title>Website Feedback Form</title>
+</head>
+
+<body style="font-family: 'Times New Roman', Times, serif; line-height: 1.5; background-color: rgb(173, 178, 225); color: #0f172a;">
+
+<h1>Website Feedback</h1>
+<p>Please fill out the form. Fields marked with * are required.</p>
+
+
+<form action="/submit-form.php" method="post">
+
+<!--User Info-->
+<fieldset style="margin-bottom: 15px;">
+    <legend> Your Information</legend>
+
+<div style="margin-bottom:10px;">
+    <label for="fullName">Full Name: <span class="required">*</label><br>
+        <input type="text" id="fullName" name="fullName">
+</div>
+
+
+<div style="margin-bottom:10px;">
+    <label for="email"> Email Address: <span class="required">*</label><br>
+        <input type="email" id="email" name="email">
+</div>
+
+<div style="margin-bottom:10px;">
+    <label for="password"> Password <span class="required">*</label><br>
+        <input type="password" id="password" name="password" required minlength="3" maxlength="16">
+</div>
+    
+
+<!--Preferences-->
+<fieldset style="margin-bottom: 15px;">
+    <legend>Preferences</legend>
+
+<div style="margin-bottom: 10px;">
+    <label for="feedbackCategory">Feedback Category: *</label><br>
+    <select id="category" name="category">
+        <option value="" disabled>Select a category</option>
+        <option value="general" selected>General Feedback</option>
+        <option value="bug" selected>Bug Report</option>
+        <option value="feature" selected>Feature</option>
+        <option value="account" selected>Account Help</option>
+    </select>
+</div>
+        
+<label for="preferedcontactmethod">Prefered Contact Method: *</label>
+<label for="additionalfeaturesofinterest">Additional Features Of Interest: *</label>
+
+<!--Comments-->
+
+<label for="comment">Leave A Comment: </label>
+<textarea id="comment-text" name="user_comment" rows="5" cols="40">Type here.</textarea>
+    <input type="sumbit" value="Submit Comment"></form>
+
+<!--Submit-->
+<label>for="comments">Please Tell us more</label>
+<textarea id="comments" name="comments" placeholder="leave us alone"></textarea>
+<button type="submit">"Submit"</button>
+<button type="reset">"Reset"</button>
+
+
+</form>
+</body>
+<footer></footer>
+
+</html>
+
+
+
+
+
+
+
+
